@@ -4,7 +4,7 @@
 
 Opción B del examen. El servicio analiza tickets bancarios en inglés y sugiere un departamento, una prioridad y una respuesta revisable. La prioridad se asigna mediante reglas y los casos urgentes o de baja confianza se envían a revisión humana.
 
-**Aplicación pública:** pendiente de despliegue.
+**Aplicación pública:** [Abrir HelpDesk AI en Streamlit](https://appdesk-ai-luis-sagastume.streamlit.app/)
 
 ## Entrenamiento y evaluación
 
